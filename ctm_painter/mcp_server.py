@@ -7,7 +7,7 @@ import tempfile
 from collections.abc import Iterator
 from contextlib import contextmanager
 from pathlib import Path
-from typing import Annotated, Literal
+from typing import Annotated, Any, Literal
 
 from mcp.server.fastmcp import FastMCP, Image
 from mcp.types import ToolAnnotations
@@ -165,9 +165,9 @@ def create_server(workspace: Path) -> FastMCP:
             project.save(staged)
         return project_summary(project, relative_name(path))
 
-    @server.tool(annotations=read_only)
+    @server.tool(annotations=read_only, structured_output=True)
     def list_connection_patterns(kind: Kind = "eight", mode: Mode = "simple", extreme: bool = False,
-                                 raw_mask: Mask | None = None) -> dict:
+                                 raw_mask: Mask | None = None) -> dict[str, Any]:
         """List drawable masks and directions. Pass raw_mask to resolve one neighborhood to its output and source masks."""
         rules = connection_rules(kind, mode, extreme)
         result = {"kind": rules.kind, "mode": mode, "extreme": extreme,
@@ -185,8 +185,8 @@ def create_server(workspace: Path) -> FastMCP:
             patterns.append(item)
         return result | {"patterns": patterns, "source_count": len(patterns), "export_count": len(rules.outputs)}
 
-    @server.tool(annotations=read_only)
-    def list_projects(directory: str = ".") -> dict:
+    @server.tool(annotations=read_only, structured_output=True)
+    def list_projects(directory: str = ".") -> dict[str, list[str]]:
         """List .ctmp projects directly in a workspace-relative directory."""
         folder = resolve_path(directory)
         if not folder.is_dir():
@@ -197,8 +197,8 @@ def create_server(workspace: Path) -> FastMCP:
                 names.append(relative_name(path))
         return {"paths": sorted(names)}
 
-    @server.tool(annotations=read_only)
-    def inspect_project(project_path: str, texture: Texture | None = None, group: str | None = None) -> dict:
+    @server.tool(annotations=read_only, structured_output=True)
+    def inspect_project(project_path: str, texture: Texture | None = None, group: str | None = None) -> dict[str, Any]:
         """Read project settings, face assignments, and group IDs. Pass a source mask or 'base' to inspect one layer stack."""
         path = resolve_path(project_path, ".ctmp")
         project = Project.load(path)
@@ -212,11 +212,11 @@ def create_server(workspace: Path) -> FastMCP:
                                "layers": [layer.metadata() for layer in project.groups[uid].stacks[key]]}
         return result
 
-    @server.tool(annotations=writes_new_file)
+    @server.tool(annotations=writes_new_file, structured_output=True)
     def create_project(output_path: str, namespace: str, block_id: str,
                        size: Literal[4, 8, 16, 32, 64, 128] = 16, kind: Kind = "eight",
                        mode: Mode = "simple", extreme: bool = False,
-                       application_mode: Application = "uniform", shared_base: bool = False) -> dict:
+                       application_mode: Application = "uniform", shared_base: bool = False) -> dict[str, Any]:
         """Create a desktop-compatible .ctmp project. Output must be a new workspace-relative path."""
         path = resolve_path(output_path, ".ctmp", existing=False)
         validate_identifiers(namespace, block_id)
@@ -225,11 +225,11 @@ def create_server(workspace: Path) -> FastMCP:
                                  detail_base=shared_base, application_mode=application_mode)
         return save_project(project, path)
 
-    @server.tool(annotations=writes_new_file)
+    @server.tool(annotations=writes_new_file, structured_output=True)
     def configure_texture_group(project_path: str, output_path: str, group: str | None = None,
                                 name: str | None = None, create: bool = False, spatial_blocking: bool | None = None,
                                 shared_base: bool | None = None, application_mode: Application | None = None,
-                                faces: list[Face] | None = None) -> dict:
+                                faces: list[Face] | None = None) -> dict[str, Any]:
         """Configure a texture group and save a new .ctmp. When creating, provide a name. Otherwise use a group ID or export_id."""
         project = Project.load(resolve_path(project_path, ".ctmp"))
         path = resolve_path(output_path, ".ctmp", existing=False)
@@ -259,11 +259,11 @@ def create_server(workspace: Path) -> FastMCP:
         project.active_group = uid
         return save_project(project, path)
 
-    @server.tool(annotations=writes_new_file)
+    @server.tool(annotations=writes_new_file, structured_output=True)
     def import_texture_layers(project_path: str, output_path: str,
                               layers: Annotated[list[LayerImport], Field(min_length=1, max_length=512)],
                               group: str | None = None, replace_stacks: bool = False,
-                              mark_complete: bool = True) -> dict:
+                              mark_complete: bool = True) -> dict[str, Any]:
         """Draw pixel grids or import PNGs in bottom-to-top order. Use exactly one of image_path or pixel_grid per layer. Save a new .ctmp."""
         project = Project.load(resolve_path(project_path, ".ctmp"))
         path = resolve_path(output_path, ".ctmp", existing=False)
@@ -306,7 +306,7 @@ def create_server(workspace: Path) -> FastMCP:
             target.active = str(layers[-1].texture)
         return save_project(project, path)
 
-    @server.tool(annotations=read_only)
+    @server.tool(annotations=read_only, structured_output=False)
     def render_texture(project_path: str, raw_mask: Mask, group: str | None = None,
                        face: Face | None = None) -> Image:
         """Return the PNG for a neighborhood mask as MCP image content. Choose a texture group or a face; default to the active group."""
@@ -316,9 +316,9 @@ def create_server(workspace: Path) -> FastMCP:
         uid = project.face_groups[face] if face is not None else select_group(project, group)
         return Image(data=png_bytes(project.render(raw_mask, uid)), format="png")
 
-    @server.tool(annotations=writes_new_file)
+    @server.tool(annotations=writes_new_file, structured_output=True)
     def export_textures(projects: Annotated[list[ExportInput], Field(min_length=1, max_length=32)],
-                        output_path: str) -> dict:
+                        output_path: str) -> dict[str, Any]:
         """Export one or more projects to a new ZIP with textures and game assets, or a standalone offline .html preview."""
         path = resolve_path(output_path, (".zip", ".html"), existing=False)
         blocks = [ExportBlock(Project.load(resolve_path(item.project_path, ".ctmp")),
