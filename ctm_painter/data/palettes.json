@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "source": "配色卡.xlsx",
+  "groups": [
+    {
+      "id": "313fb455a1075a5d800b2193bd110059",
+      "name": "时间",
+      "cards": [
+        {
+          "id": "81838b8c3c1d56cb83feb28f49513033",
+          "name": "深眠-4点",
+          "colors": [
+            "#081020",
+            "#182050",
+            "#485890",
+            "#B8B8C0"
+          ],
+          "source": "Sheet1!B3"
+        },
+        {
+          "id": "3d05d4a1f918548c9a3f9089393edc17",
+          "name": "清晨-5点",
+          "colors": [
+            "#384078",
+            "#6278B0",
+            "#A0A0C0",
+            "#C8C0B0"
+          ],
+          "source": "Sheet1!B4"
+        },
+        {
+          "id": "bd83cbc0bfa75985820d60a0e8294b58",
+          "name": "目醒-7点",
+          "colors": [
+            "#5878A8",
+            "#90B0C8",
+            "#C0D0D3",
+            "#E8E8D8"
+          ],
+          "source": "Sheet1!B5"
+        },
+        {
+          "id": "8958e30a4f4c5ab69022f7b763362bc6",
+          "name": "碧天-9点",
+          "colors": [
+            "#4080B0",
+            "#5090B8",
+            "#88B8D0",
+            "#B0D0D8"
+          ],
+          "source": "Sheet1!B6"
+        },
+        {
+          "id": "d936674874535a1fb33cb56729640392",
+          "name": "苍穹-10点",
+          "colors": [
+            "#4878B8",
+            "#6098D0",
+            "#78B0EE",
+            "#B0D8F0"
+          ],
+          "source": "Sheet1!B7"
+        },
+        {
+          "id": "906ba51c2fe951828565167f04967b7b",
+          "name": "绀碧-12点",
+          "colors": [
+            "#3048A0",
+            "#4060B8",
+            "#6088D0",
+            "#90B0E0"
+          ],
+          "source": "Sheet1!B8"
+        },
+        {
+          "id": "432e1cc3cdc6526bab0ca2bd86b497b3",
+          "name": "住宿-13点",
+          "colors": [
+            "#3848A8",
+            "#4858B0",
+            "#6080C0",
+            "#90A8C8"
+          ],
+          "source": "Sheet1!B9"
+        },
+        {
+          "id": "dfe9b4d0e0f954fd83bd654464f44cd8",
+          "name": "昼过-15点",
+          "colors": [
+            "#5870B8",
+            "#6880B8",
+            "#88A0C0",
+            "#B8C1C0"
+          ],
+          "source": "Sheet1!B10"
+        },
+        {
+          "id": "9a2b4c9cf72e5a669513179db0d3c106",
+          "name": "夕景-16点",
+          "colors": [
+            "#6888A8",
+            "#90A0B8",
+            "#A8B0C0",
+            "#D8C8B0"
+          ],
+          "source": "Sheet1!B11"
+        },
+        {
+          "id": "4e650f09ddc25d0c91507b48c28b2b76",
+          "name": "斜阳-17点",
+          "colors": [
+            "#203870",
+            "#385890",
+            "#A8A8A8",
+            "#E0C8B0"
+          ],
+          "source": "Sheet1!B12"
+        },
+        {
+          "id": "cce8856ccd76529f8eab0fd87b1ef311",
+          "name": "落日-18点",
+          "colors": [
+            "#202850",
+            "#303868",
+            "#807890",
+            "#D0A088"
+          ],
+          "source": "Sheet1!B13"
+        },
+        {
+          "id": "715566acc3995ed181daf0b6c04ca9a9",
+          "name": "宵夜-19点",
+          "colors": [
+            "#181838",
+            "#283058",
+            "#304078",
+            "#5058A0"
+          ],
+          "source": "Sheet1!B14"
+        }
+      ]
+    },
+    {
+      "id": "867aa326ed3f5750b0fabf3fa18eb039",
+      "name": "星球",
+      "cards": [
+        {
+          "id": "3ffd3623f2a85ab4a3327eec24e558cb",
+          "name": "水星",
+          "colors": [
+            "#D2D2D2",
+            "#B1BAB1",
+            "#697073",
+            "#6C7E85",
+            "#A3A3A3"
+          ],
+          "source": "Sheet1!B15"
+        },
+        {
+          "id": "892778f54f0b5f5c881c55749a2584b4",
+          "name": "金星",
+          "colors": [
+            "#EC9D39",
+            "#ED9C62",
+            "#EFB03E",
+            "#F5E04C",
+            "#E9702D"
+          ],
+          "source": "Sheet1!B16"
+        },
+        {
+          "id": "98747b3c480d5c9bb4b87bb22efbbf64",
+          "name": "地球",
+          "colors": [
+            "#EBEBEB",
+            "#BC8F66",
+            "#84BC81",
+            "#D6E6F1",
+            "#4E88F7"
+          ],
+          "source": "Sheet1!B17"
+        },
+        {
+          "id": "eaaac0e0f13b564281d0237b2a34cf91",
+          "name": "火星",
+          "colors": [
+            "#F4D395",
+            "#F0AE90",
+            "#EBEBEB",
+            "#A97F6E",
+            "#CA6B44"
+          ],
+          "source": "Sheet1!B18"
+        },
+        {
+          "id": "4fe6638097ad5424ad4d2dab5d870faf",
+          "name": "木星",
+          "colors": [
+            "#A69379",
+            "#EBD0A9",
+            "#A29B8F",
+            "#ACB5BE",
+            "#E6BE86"
+          ],
+          "source": "Sheet1!B19"
+        },
+        {
+          "id": "16655940092c5850917b43cb81001e64",
+          "name": "土星",
+          "colors": [
+            "#4E5043",
+            "#868376",
+            "#C2C3A8",
+            "#B7B9A2",
+            "#AAAB94"
+          ],
+          "source": "Sheet1!B20"
+        },
+        {
+          "id": "f31f2fe341e155dea666fb7c06b1cfc4",
+          "name": "天王星",
+          "colors": [
+            "#6B9ED1",
+            "#79C8D3",
+            "#82EBFC",
+            "#5BAAF8",
+            "#A7D9FA"
+          ],
+          "source": "Sheet1!B21"
+        },
+        {
+          "id": "2f6886e83eb1565d957901a0ab30b248",
+          "name": "海王星",
+          "colors": [
+            "#A3C9DA",
+            "#B37CD0",
+            "#7EFBF6",
+            "#FAF29C",
+            "#EA42F6"
+          ],
+          "source": "Sheet1!B22"
+        },
+        {
+          "id": "fa2486e4b1a8561892c66abe7ac9fbdf",
+          "name": "冥王星",
+          "colors": [
+            "#D6C9A7",
+            "#D4C499",
+            "#79632E",
+            "#706549",
+            "#948663"
+          ],
+          "source": "Sheet1!B23"
+        },
+        {
+          "id": "8b503571183e5a44ab890eb30eab385d",
+          "name": "月球",
+          "colors": [
+            "#E3E3E3",
+            "#9C9342",
+            "#383536",
+            "#F9F4C7",
+            "#877351"
+          ],
+          "source": "Sheet1!B24"
+        }
+      ]
+    }
+  ]
+}

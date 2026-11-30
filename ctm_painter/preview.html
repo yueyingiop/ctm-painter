@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>连接纹理 · 方块预览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#14191e;color:#e0e8e8;font:14px "Segoe UI","Microsoft YaHei",sans-serif;overflow:hidden}
+canvas{display:block}#tools{position:fixed;top:20px;left:20px;width:265px;background:#20282eee;border:1px solid #3b484f;border-radius:12px;padding:20px;box-shadow:0 12px 40px #0004}
+h1{font-size:18px;font-weight:600;margin:0 0 8px}#id{color:#84d8af;word-break:break-all;margin-bottom:20px;font-family:monospace}p{color:#aab8c1;line-height:1.7;margin:12px 0}
+button,select{background:#313e47;color:#e1eaeb;border:1px solid #4a5b66;border-radius:6px;padding:9px 12px;cursor:pointer;font:inherit}button:hover{background:#455763}button:disabled{opacity:.45;cursor:default}
+button.active{background:#367455;border-color:#84d8af}.row{display:flex;gap:8px;margin:9px 0;flex-wrap:wrap}.row button{flex:1;white-space:nowrap}label{display:flex;align-items:center;gap:7px;color:#bac9d0;margin:14px 0}
+#status{font-size:12px;color:#91a9b7;margin-top:14px}#error{position:fixed;bottom:20px;left:20px;color:#ffb3a6;background:#442a26;padding:16px;max-width:700px;display:none;border-radius:8px}[hidden]{display:none!important}
+@media(max-width:650px){#tools{top:8px;left:8px;width:220px;padding:12px;font-size:12px}h1{font-size:16px}}
+</style>
+</head>
+<body>
+<section id="tools">
+<h1>连接纹理预览</h1><div id="id"></div>
+<label id="block-choice" hidden>当前方块 <select id="block-type" style="min-width:0;max-width:160px"></select></label>
+<div class="row"><button id="place" class="active">放置</button><button id="remove">移除</button></div>
+<div class="row"><button id="wall">墙面</button><button id="floor">地面</button><button id="corner">转角</button></div>
+<div class="row"><button id="undo">撤回</button><button id="clear">清空</button></div>
+<div class="row"><button id="reset">重置视角</button><button id="screenshot">保存截图</button></div>
+<label><input type="checkbox" id="grid" checked>显示地面网格</label>
+<label><input type="checkbox" id="lighting" checked>显示光照</label>
+<label>渲染类型 <select id="render-type"><option value="cutout">镂空</option><option value="translucent">半透明</option><option value="solid">不透明</option></select></label>
+<p>左键放置或移除方块<br>Shift + 左键临时移除<br>右键拖动旋转，滚轮缩放<br>中键拖动平移</p>
+<div id="status" role="status">正在载入纹理</div>
+</section>
+<div id="error" role="alert"></div>
+<script>/*__THREE_LIBRARY__*/</script>
+<script>const PROJECT = /*__PROJECT_DATA__*/;</script>
+<script>/*__PREVIEW_APP__*/</script>
+</body>
+</html>

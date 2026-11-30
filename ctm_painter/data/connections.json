@@ -1,0 +1,3174 @@
+{
+  "source": "连接纹理.xlsx",
+  "directions": [
+    "N",
+    "E",
+    "S",
+    "W",
+    "NE",
+    "SE",
+    "SW",
+    "NW"
+  ],
+  "sheets": {
+    "详情": [
+      {
+        "type": "four",
+        "cell": "E4",
+        "mask": 0,
+        "roles": {}
+      },
+      {
+        "type": "four",
+        "cell": "I4",
+        "mask": 2,
+        "roles": {
+          "E": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "M4",
+        "mask": 1,
+        "roles": {
+          "N": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "Q4",
+        "mask": 8,
+        "roles": {
+          "W": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "U4",
+        "mask": 4,
+        "roles": {
+          "S": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "Y4",
+        "mask": 15,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "E8",
+        "mask": 6,
+        "roles": {
+          "E": "primary",
+          "S": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "I8",
+        "mask": 10,
+        "roles": {
+          "E": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "M8",
+        "mask": 3,
+        "roles": {
+          "N": "primary",
+          "E": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "Q8",
+        "mask": 12,
+        "roles": {
+          "S": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "U8",
+        "mask": 5,
+        "roles": {
+          "N": "primary",
+          "S": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "Y8",
+        "mask": 9,
+        "roles": {
+          "N": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "E12",
+        "mask": 14,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "I12",
+        "mask": 7,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "M12",
+        "mask": 13,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "Q12",
+        "mask": 11,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E18",
+        "mask": 0,
+        "roles": {}
+      },
+      {
+        "type": "eight",
+        "cell": "I18",
+        "mask": 15,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M18",
+        "mask": 143,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q18",
+        "mask": 31,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U18",
+        "mask": 47,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y18",
+        "mask": 79,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E23",
+        "mask": 159,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I23",
+        "mask": 175,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M23",
+        "mask": 207,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q23",
+        "mask": 63,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U23",
+        "mask": 95,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y23",
+        "mask": 111,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E28",
+        "mask": 191,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I28",
+        "mask": 223,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M28",
+        "mask": 239,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q28",
+        "mask": 127,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U28",
+        "mask": 255,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E33",
+        "mask": 2,
+        "roles": {
+          "E": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I33",
+        "mask": 1,
+        "roles": {
+          "N": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M33",
+        "mask": 8,
+        "roles": {
+          "W": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q33",
+        "mask": 4,
+        "roles": {
+          "S": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U33",
+        "mask": 18,
+        "roles": {
+          "E": "primary",
+          "NE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y33",
+        "mask": 34,
+        "roles": {
+          "E": "primary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E38",
+        "mask": 129,
+        "roles": {
+          "N": "primary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I38",
+        "mask": 17,
+        "roles": {
+          "N": "primary",
+          "NE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M38",
+        "mask": 72,
+        "roles": {
+          "W": "primary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q38",
+        "mask": 136,
+        "roles": {
+          "W": "primary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U38",
+        "mask": 36,
+        "roles": {
+          "S": "primary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y38",
+        "mask": 68,
+        "roles": {
+          "S": "primary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E43",
+        "mask": 50,
+        "roles": {
+          "E": "primary",
+          "NE": "secondary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I43",
+        "mask": 145,
+        "roles": {
+          "N": "primary",
+          "NE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M43",
+        "mask": 200,
+        "roles": {
+          "W": "primary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q43",
+        "mask": 100,
+        "roles": {
+          "S": "primary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E48",
+        "mask": 6,
+        "roles": {
+          "E": "primary",
+          "S": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I48",
+        "mask": 10,
+        "roles": {
+          "E": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M48",
+        "mask": 3,
+        "roles": {
+          "N": "primary",
+          "E": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q48",
+        "mask": 12,
+        "roles": {
+          "S": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U48",
+        "mask": 5,
+        "roles": {
+          "N": "primary",
+          "S": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y48",
+        "mask": 9,
+        "roles": {
+          "N": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E53",
+        "mask": 38,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I53",
+        "mask": 22,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M53",
+        "mask": 70,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q53",
+        "mask": 19,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "NE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U53",
+        "mask": 131,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y53",
+        "mask": 35,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E58",
+        "mask": 76,
+        "roles": {
+          "S": "primary",
+          "W": "primary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I58",
+        "mask": 44,
+        "roles": {
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M58",
+        "mask": 140,
+        "roles": {
+          "S": "primary",
+          "W": "primary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q58",
+        "mask": 137,
+        "roles": {
+          "N": "primary",
+          "W": "primary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U58",
+        "mask": 73,
+        "roles": {
+          "N": "primary",
+          "W": "primary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y58",
+        "mask": 25,
+        "roles": {
+          "N": "primary",
+          "W": "primary",
+          "NE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E63",
+        "mask": 138,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I63",
+        "mask": 26,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M63",
+        "mask": 42,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q63",
+        "mask": 74,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E68",
+        "mask": 133,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I68",
+        "mask": 21,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "NE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M68",
+        "mask": 37,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q68",
+        "mask": 69,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E73",
+        "mask": 54,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I73",
+        "mask": 102,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M73",
+        "mask": 86,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q73",
+        "mask": 147,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "NE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U73",
+        "mask": 51,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "NE": "secondary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y73",
+        "mask": 163,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E78",
+        "mask": 108,
+        "roles": {
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I78",
+        "mask": 204,
+        "roles": {
+          "S": "primary",
+          "W": "primary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M78",
+        "mask": 172,
+        "roles": {
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q78",
+        "mask": 201,
+        "roles": {
+          "N": "primary",
+          "W": "primary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U78",
+        "mask": 153,
+        "roles": {
+          "N": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y78",
+        "mask": 89,
+        "roles": {
+          "N": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E83",
+        "mask": 154,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I83",
+        "mask": 170,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M83",
+        "mask": 202,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q83",
+        "mask": 58,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U83",
+        "mask": 90,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y83",
+        "mask": 106,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E88",
+        "mask": 149,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I88",
+        "mask": 165,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M88",
+        "mask": 197,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q88",
+        "mask": 53,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U88",
+        "mask": 85,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y88",
+        "mask": 101,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E93",
+        "mask": 118,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I93",
+        "mask": 179,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M93",
+        "mask": 236,
+        "roles": {
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q93",
+        "mask": 217,
+        "roles": {
+          "N": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U93",
+        "mask": 186,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y93",
+        "mask": 122,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E98",
+        "mask": 234,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I98",
+        "mask": 218,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M98",
+        "mask": 181,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q98",
+        "mask": 117,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U98",
+        "mask": 229,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y98",
+        "mask": 213,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E103",
+        "mask": 246,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I103",
+        "mask": 250,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M103",
+        "mask": 243,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q103",
+        "mask": 252,
+        "roles": {
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U103",
+        "mask": 245,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y103",
+        "mask": 249,
+        "roles": {
+          "N": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E108",
+        "mask": 14,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I108",
+        "mask": 7,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M108",
+        "mask": 13,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q108",
+        "mask": 11,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E113",
+        "mask": 142,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I113",
+        "mask": 30,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M113",
+        "mask": 46,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q113",
+        "mask": 78,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E118",
+        "mask": 135,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I118",
+        "mask": 23,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M118",
+        "mask": 39,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q118",
+        "mask": 71,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E123",
+        "mask": 141,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I123",
+        "mask": 29,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M123",
+        "mask": 45,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q123",
+        "mask": 77,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E128",
+        "mask": 139,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "W": "primary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I128",
+        "mask": 27,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M128",
+        "mask": 43,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "W": "primary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q128",
+        "mask": 75,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "W": "primary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E133",
+        "mask": 158,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I133",
+        "mask": 174,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M133",
+        "mask": 206,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q133",
+        "mask": 62,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U133",
+        "mask": 94,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y133",
+        "mask": 110,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E138",
+        "mask": 151,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I138",
+        "mask": 167,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M138",
+        "mask": 199,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q138",
+        "mask": 55,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U138",
+        "mask": 87,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y138",
+        "mask": 103,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E143",
+        "mask": 157,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I143",
+        "mask": 173,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M143",
+        "mask": 205,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q143",
+        "mask": 61,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U143",
+        "mask": 93,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y143",
+        "mask": 109,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E148",
+        "mask": 155,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I148",
+        "mask": 171,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M148",
+        "mask": 203,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "W": "primary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q148",
+        "mask": 59,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U148",
+        "mask": 91,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y148",
+        "mask": 107,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E153",
+        "mask": 190,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I153",
+        "mask": 126,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M153",
+        "mask": 238,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q153",
+        "mask": 222,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E158",
+        "mask": 183,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I158",
+        "mask": 119,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M158",
+        "mask": 231,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q158",
+        "mask": 215,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E163",
+        "mask": 189,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I163",
+        "mask": 125,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M163",
+        "mask": 237,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q163",
+        "mask": 221,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E168",
+        "mask": 187,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I168",
+        "mask": 123,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M168",
+        "mask": 235,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q168",
+        "mask": 219,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E173",
+        "mask": 254,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I173",
+        "mask": 247,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M173",
+        "mask": 253,
+        "roles": {
+          "N": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q173",
+        "mask": 251,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      }
+    ],
+    "精简": [
+      {
+        "type": "four",
+        "cell": "E4",
+        "mask": 0,
+        "roles": {}
+      },
+      {
+        "type": "four",
+        "cell": "I4",
+        "mask": 2,
+        "roles": {
+          "E": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "M4",
+        "mask": 6,
+        "roles": {
+          "E": "primary",
+          "S": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "Q4",
+        "mask": 10,
+        "roles": {
+          "E": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "U4",
+        "mask": 14,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "Y4",
+        "mask": 15,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E11",
+        "mask": 0,
+        "roles": {}
+      },
+      {
+        "type": "eight",
+        "cell": "I11",
+        "mask": 15,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M11",
+        "mask": 143,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q11",
+        "mask": 159,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U11",
+        "mask": 175,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y11",
+        "mask": 191,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "AC11",
+        "mask": 255,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E16",
+        "mask": 2,
+        "roles": {
+          "E": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I16",
+        "mask": 18,
+        "roles": {
+          "E": "primary",
+          "NE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M16",
+        "mask": 34,
+        "roles": {
+          "E": "primary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q16",
+        "mask": 50,
+        "roles": {
+          "E": "primary",
+          "NE": "secondary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E21",
+        "mask": 6,
+        "roles": {
+          "E": "primary",
+          "S": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I21",
+        "mask": 10,
+        "roles": {
+          "E": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M21",
+        "mask": 38,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q21",
+        "mask": 22,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U21",
+        "mask": 70,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y21",
+        "mask": 138,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "AC21",
+        "mask": 26,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E26",
+        "mask": 54,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I26",
+        "mask": 102,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M26",
+        "mask": 86,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q26",
+        "mask": 154,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U26",
+        "mask": 202,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y26",
+        "mask": 170,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "AC26",
+        "mask": 90,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E31",
+        "mask": 118,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I31",
+        "mask": 218,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M31",
+        "mask": 186,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q31",
+        "mask": 246,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U31",
+        "mask": 250,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E36",
+        "mask": 14,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I36",
+        "mask": 142,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M36",
+        "mask": 30,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q36",
+        "mask": 46,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U36",
+        "mask": 78,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y36",
+        "mask": 254,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E41",
+        "mask": 158,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I41",
+        "mask": 174,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M41",
+        "mask": 206,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q41",
+        "mask": 62,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U41",
+        "mask": 94,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y41",
+        "mask": 110,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E46",
+        "mask": 190,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I46",
+        "mask": 126,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M46",
+        "mask": 238,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q46",
+        "mask": 222,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      }
+    ],
+    "极简": [
+      {
+        "type": "four",
+        "cell": "E4",
+        "mask": 0,
+        "roles": {}
+      },
+      {
+        "type": "four",
+        "cell": "I4",
+        "mask": 2,
+        "roles": {
+          "E": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "M4",
+        "mask": 6,
+        "roles": {
+          "E": "primary",
+          "S": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "Q4",
+        "mask": 10,
+        "roles": {
+          "E": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "U4",
+        "mask": 14,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "four",
+        "cell": "Y4",
+        "mask": 15,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E11",
+        "mask": 0,
+        "roles": {}
+      },
+      {
+        "type": "eight",
+        "cell": "I11",
+        "mask": 15,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M11",
+        "mask": 143,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q11",
+        "mask": 159,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U11",
+        "mask": 175,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y11",
+        "mask": 191,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "AC11",
+        "mask": 255,
+        "roles": {
+          "N": "primary",
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "secondary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E16",
+        "mask": 2,
+        "roles": {
+          "E": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I16",
+        "mask": 18,
+        "roles": {
+          "E": "primary",
+          "NE": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M16",
+        "mask": 34,
+        "roles": {
+          "E": "primary",
+          "SE": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q16",
+        "mask": 50,
+        "roles": {
+          "E": "primary",
+          "NE": "ignored",
+          "SE": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E21",
+        "mask": 6,
+        "roles": {
+          "E": "primary",
+          "S": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I21",
+        "mask": 10,
+        "roles": {
+          "E": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M21",
+        "mask": 38,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q21",
+        "mask": 22,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "NE": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U21",
+        "mask": 70,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "SW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y21",
+        "mask": 138,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "AC21",
+        "mask": 26,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E26",
+        "mask": 54,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "NE": "ignored",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I26",
+        "mask": 102,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "SE": "secondary",
+          "SW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M26",
+        "mask": 86,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "NE": "ignored",
+          "SW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q26",
+        "mask": 154,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "ignored",
+          "NW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U26",
+        "mask": 202,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "SW": "ignored",
+          "NW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y26",
+        "mask": 170,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "SE": "ignored",
+          "NW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "AC26",
+        "mask": 90,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "ignored",
+          "SW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E31",
+        "mask": 118,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "NE": "ignored",
+          "SE": "secondary",
+          "SW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I31",
+        "mask": 218,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "ignored",
+          "SW": "ignored",
+          "NW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M31",
+        "mask": 186,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "ignored",
+          "SE": "ignored",
+          "NW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q31",
+        "mask": 246,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "NE": "ignored",
+          "SE": "secondary",
+          "SW": "ignored",
+          "NW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U31",
+        "mask": 250,
+        "roles": {
+          "E": "primary",
+          "W": "primary",
+          "NE": "ignored",
+          "SE": "ignored",
+          "SW": "ignored",
+          "NW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E36",
+        "mask": 14,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I36",
+        "mask": 142,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M36",
+        "mask": 30,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q36",
+        "mask": 46,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U36",
+        "mask": 78,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y36",
+        "mask": 254,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "ignored",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E41",
+        "mask": 158,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "ignored",
+          "NW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I41",
+        "mask": 174,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "NW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M41",
+        "mask": 206,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SW": "secondary",
+          "NW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q41",
+        "mask": 62,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "ignored",
+          "SE": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "U41",
+        "mask": 94,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "ignored",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Y41",
+        "mask": 110,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "E46",
+        "mask": 190,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "ignored",
+          "SE": "secondary",
+          "NW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "I46",
+        "mask": 126,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "ignored",
+          "SE": "secondary",
+          "SW": "secondary"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "M46",
+        "mask": 238,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "SE": "secondary",
+          "SW": "secondary",
+          "NW": "ignored"
+        }
+      },
+      {
+        "type": "eight",
+        "cell": "Q46",
+        "mask": 222,
+        "roles": {
+          "E": "primary",
+          "S": "primary",
+          "W": "primary",
+          "NE": "ignored",
+          "SW": "secondary",
+          "NW": "ignored"
+        }
+      }
+    ]
+  }
+}

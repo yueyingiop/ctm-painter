@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv*/
+.build/
+build/
+dist/
+发布/
+验证/
+*.ctmp
+*.sqlite3*
+*.log
+.env
+待确认事项.md
+凌晨430进度.md
+开发进度.json
+/tools/deadline_checkpoint.py

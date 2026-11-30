@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctm-painter"
+dynamic = ["version"]
+description = "Minecraft connected texture painter and file-based automation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=9.3,<13"]
+
+[project.optional-dependencies]
+desktop = ["PySide6-Essentials==6.8.3"]
+mcp = ["mcp>=1.30,<2"]
+
+[project.scripts]
+ctm-painter-mcp = "ctm_painter.mcp_server:main"
+
+[tool.setuptools.packages.find]
+include = ["ctm_painter"]
+
+[tool.setuptools.dynamic]
+version = {attr = "ctm_painter.__version__"}
+
+[tool.setuptools.package-data]
+ctm_painter = ["data/*", "forge/*", "vendor/*.*", "vendor/licenses/*", "preview.html", "preview.js"]

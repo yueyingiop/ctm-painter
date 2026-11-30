@@ -1,0 +1,209 @@
+package __JAVA_PACKAGE__;
+
+import com.google.gson.JsonArray;
+import com.google.gson.JsonDeserializationContext;
+import com.google.gson.JsonObject;
+import com.google.gson.JsonParseException;
+import net.minecraft.client.renderer.RenderType;
+import net.minecraft.client.renderer.block.model.BakedQuad;
+import net.minecraft.client.renderer.block.model.ItemOverrides;
+import net.minecraft.client.renderer.texture.TextureAtlasSprite;
+import net.minecraft.client.resources.model.BakedModel;
+import net.minecraft.client.resources.model.Material;
+import net.minecraft.client.resources.model.ModelBaker;
+import net.minecraft.client.resources.model.ModelState;
+import net.minecraft.client.resources.model.UnbakedModel;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.level.BlockAndTintGetter;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraftforge.api.distmarker.Dist;
+import net.minecraftforge.client.event.ModelEvent;
+import net.minecraftforge.client.model.BakedModelWrapper;
+import net.minecraftforge.client.model.data.ModelData;
+import net.minecraftforge.client.model.data.ModelProperty;
+import net.minecraftforge.client.model.geometry.IGeometryBakingContext;
+import net.minecraftforge.client.model.geometry.IGeometryLoader;
+import net.minecraftforge.client.model.geometry.IUnbakedGeometry;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.fml.common.Mod;
+
+import java.util.HashMap;
+import java.util.EnumMap;
+import java.util.LinkedHashSet;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.function.Function;
+
+/** Generated for Minecraft 1.20.1, Forge 47.x, Java 17. */
+@Mod.EventBusSubscriber(modid = "__MOD_ID__", bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+public final class ConnectedTextureModels {
+    private ConnectedTextureModels() {
+    }
+
+    @SubscribeEvent
+    public static void registerLoaders(ModelEvent.RegisterGeometryLoaders event) {
+        event.register("connected", new Loader());
+    }
+
+    private static final class Loader implements IGeometryLoader<Geometry> {
+        @Override
+        public Geometry read(JsonObject json, JsonDeserializationContext context) {
+            ResourceLocation fallback = readLocation(json.get("fallback").getAsString());
+            Map<String, Map<Integer, ResourceLocation>> groups = new HashMap<>();
+            if (json.has("groups")) {
+                json.getAsJsonObject("groups").entrySet().forEach(entry ->
+                        groups.put(entry.getKey(), readVariants(entry.getValue().getAsJsonObject())));
+            } else {
+                groups.put("default", readVariants(json.getAsJsonObject("variants")));
+            }
+            JsonArray lookupJson = json.getAsJsonArray("lookup");
+            if (lookupJson == null || lookupJson.size() != 256) {
+                throw new JsonParseException("Connected texture lookup must contain 256 entries");
+            }
+            int[] lookup = new int[256];
+            for (int i = 0; i < lookup.length; i++) {
+                lookup[i] = lookupJson.get(i).getAsInt();
+            }
+            Map<Direction, Map<Integer, ResourceLocation>> faces = new EnumMap<>(Direction.class);
+            boolean[] spatialBlocking = new boolean[6];
+            JsonObject blockingJson = json.getAsJsonObject("spatial_blocking");
+            for (Direction face : Direction.values()) {
+                String group = json.has("groups")
+                        ? json.getAsJsonObject("face_groups").get(face.getName()).getAsString() : "default";
+                Map<Integer, ResourceLocation> variants = groups.get(group);
+                if (variants == null) {
+                    throw new JsonParseException("Missing texture group " + group);
+                }
+                for (int mask : lookup) {
+                    if (!variants.containsKey(mask)) {
+                        throw new JsonParseException("Missing connected texture variant " + mask + " in " + group);
+                    }
+                }
+                faces.put(face, variants);
+                spatialBlocking[face.ordinal()] = blockingJson != null && blockingJson.has(group)
+                        && blockingJson.get(group).getAsBoolean();
+            }
+            return new Geometry(fallback, faces, lookup, spatialBlocking);
+        }
+
+        private Map<Integer, ResourceLocation> readVariants(JsonObject json) {
+            Map<Integer, ResourceLocation> variants = new HashMap<>();
+            json.entrySet().forEach(entry -> variants.put(Integer.parseInt(entry.getKey()),
+                    readLocation(entry.getValue().getAsString())));
+            return variants;
+        }
+
+        private ResourceLocation readLocation(String value) {
+            ResourceLocation location = ResourceLocation.tryParse(value);
+            if (location == null) {
+                throw new JsonParseException("Invalid model location " + value);
+            }
+            return location;
+        }
+    }
+
+    private record Geometry(ResourceLocation fallback, Map<Direction, Map<Integer, ResourceLocation>> faces,
+                            int[] lookup, boolean[] spatialBlocking) implements IUnbakedGeometry<Geometry> {
+        @Override
+        public void resolveParents(Function<ResourceLocation, UnbakedModel> modelGetter,
+                                   IGeometryBakingContext context) {
+            Set<ResourceLocation> dependencies = new LinkedHashSet<>();
+            faces.values().forEach(variants -> dependencies.addAll(variants.values()));
+            dependencies.add(fallback);
+            for (ResourceLocation location : dependencies) {
+                modelGetter.apply(location).resolveParents(modelGetter);
+            }
+        }
+
+        @Override
+        public BakedModel bake(IGeometryBakingContext context, ModelBaker baker,
+                               Function<Material, TextureAtlasSprite> spriteGetter, ModelState state,
+                               ItemOverrides overrides, ResourceLocation location) {
+            Map<ResourceLocation, BakedModel> baked = new HashMap<>();
+            BakedModel[][] choices = new BakedModel[6][256];
+            for (Direction face : Direction.values()) {
+                Map<Integer, ResourceLocation> variants = faces.get(face);
+                for (int i = 0; i < lookup.length; i++) {
+                    ResourceLocation model = variants.get(lookup[i]);
+                    choices[face.ordinal()][i] = baked.computeIfAbsent(model,
+                            key -> baker.bake(key, state, spriteGetter));
+                }
+            }
+            return new ConnectedModel(baker.bake(fallback, state, spriteGetter), choices, spatialBlocking);
+        }
+    }
+
+    private static final class ConnectedModel extends BakedModelWrapper<BakedModel> {
+        private static final ModelProperty<int[]> FACE_MASKS = new ModelProperty<>();
+        private static final int[][] OFFSETS = {
+                {0, 1}, {1, 0}, {0, -1}, {-1, 0}, {1, 1}, {1, -1}, {-1, -1}, {-1, 1}
+        };
+        private final BakedModel[][] choices;
+        private final boolean[] spatialBlocking;
+
+        private ConnectedModel(BakedModel fallback, BakedModel[][] choices, boolean[] spatialBlocking) {
+            super(fallback);
+            this.choices = choices;
+            this.spatialBlocking = spatialBlocking;
+        }
+
+        @Override
+        public ModelData getModelData(BlockAndTintGetter level, BlockPos pos, BlockState state, ModelData data) {
+            int[] masks = new int[6];
+            BlockPos.MutableBlockPos neighbor = new BlockPos.MutableBlockPos();
+            for (Direction face : Direction.values()) {
+                Direction north = switch (face) {
+                    case UP -> Direction.NORTH;
+                    case DOWN -> Direction.SOUTH;
+                    default -> Direction.UP;
+                };
+                Direction east = switch (face) {
+                    case NORTH -> Direction.WEST;
+                    case SOUTH, UP, DOWN -> Direction.EAST;
+                    case EAST -> Direction.NORTH;
+                    case WEST -> Direction.SOUTH;
+                };
+                int mask = 0;
+                int blockedMask = 0;
+                for (int i = 0; i < OFFSETS.length; i++) {
+                    int u = OFFSETS[i][0];
+                    int v = OFFSETS[i][1];
+                    neighbor.set(pos.getX() + u * east.getStepX() + v * north.getStepX(),
+                            pos.getY() + u * east.getStepY() + v * north.getStepY(),
+                            pos.getZ() + u * east.getStepZ() + v * north.getStepZ());
+                    if (level.getBlockState(neighbor).is(state.getBlock())) {
+                        if (spatialBlocking[face.ordinal()]
+                                && level.getBlockState(neighbor.relative(face)).is(state.getBlock())) {
+                            blockedMask |= 1 << i;
+                        } else {
+                            mask |= 1 << i;
+                        }
+                    }
+                }
+                // Hidden primary faces also interrupt their adjacent corner connections.
+                for (int corner = 0; corner < 4; corner++) {
+                    int edges = (1 << corner) | (1 << ((corner + 1) % 4));
+                    if ((blockedMask & edges) != 0) {
+                        mask &= ~(1 << (corner + 4));
+                    }
+                }
+                masks[face.ordinal()] = mask;
+            }
+            return data.derive().with(FACE_MASKS, masks).build();
+        }
+
+        @Override
+        public List<BakedQuad> getQuads(BlockState state, Direction side, RandomSource random,
+                                        ModelData data, RenderType renderType) {
+            int[] masks = data.get(FACE_MASKS);
+            if (side == null || masks == null) {
+                return originalModel.getQuads(state, side, random, data, renderType);
+            }
+            return choices[side.ordinal()][masks[side.ordinal()]].getQuads(state, side, random, data, renderType);
+        }
+    }
+}
